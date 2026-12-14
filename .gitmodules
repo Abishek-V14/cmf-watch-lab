@@ -1,0 +1,6 @@
+[submodule "third_party/cmf-watch-utils"]
+	path = third_party/cmf-watch-utils
+	url = https://github.com/fmctools/cmf-watch-utils.git
+[submodule "third_party/cmf-watch-sdk"]
+	path = third_party/cmf-watch-sdk
+	url = https://github.com/fmctools/cmf-watch-sdk.git

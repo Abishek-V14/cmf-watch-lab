@@ -1,0 +1,20 @@
+# build results
+out/
+runs/
+__pycache__/
+target/
+.venv/
+*.wp2app
+# yours, not for a public repository
+apps/omnimatrix/my-pictures/*
+apps/omnimatrix/my-sounds/*
+!apps/omnimatrix/my-*/README.md
+/firmware/
+JX402*
+app*.bin
+*.wfc
+*.font
+.watch_state.json
+watch.addr
+*.log
+.env
